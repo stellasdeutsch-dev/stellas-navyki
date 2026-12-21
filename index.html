@@ -322,14 +322,41 @@ section[id]{scroll-margin-top:50px}
 .pdfb b,.ts,.tl2,.rx p,.scards{hyphens:manual;-webkit-hyphens:manual}
 @media(min-width:834px) and (max-width:1099px){.stage{min-height:700px}.photo-wrap{width:310px}.hdoc{height:560px}.lead-l{width:205px;font-size:19px;top:420px}.hbtns{width:225px;top:420px}.hbtns .btn{padding:0 14px}.dbub{display:none}.rb1,.rb2{top:240px}}
 
+/* ===== чек-лист запуска: подпись логотипа, связь, пункты, блик, окно при уходе ===== */
+.logo .nm{display:block;line-height:1.05}.logo .nm small{display:block;font:500 11.5px/1.2 Onest,sans-serif;letter-spacing:0;opacity:.8;margin-top:3px;white-space:nowrap}
+.tgi{width:44px;height:44px;border-radius:50%;display:inline-grid;place-items:center;flex:none;background:var(--blue-l);color:var(--blue-d);transition:background .2s,color .2s,scale .2s}.tgi:hover{background:var(--blue);color:#fff;scale:1.06}
+.tgi svg,.pts svg,.xq svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.tgi svg{width:20px;height:20px}
+.pts{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:7px;font-size:15.5px;line-height:1.35;text-align:left;hyphens:manual;-webkit-hyphens:manual}.pts li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:9px;align-items:start}.pts svg{width:18px;height:18px;margin-top:1px;stroke-width:3;color:var(--blue)}
+.aft,.lead-l,.fsz,.pdfn span,.xq h2,.xq p{text-wrap:balance}
+.aft{font-size:14.5px;line-height:1.35;margin:10px 0 0;text-align:center;hyphens:manual;-webkit-hyphens:manual}
+.btn:not(.ghost,.white,.sm){position:relative;overflow:hidden}.btn:not(.ghost,.white,.sm)::after{content:"";position:absolute;inset:-20% auto -20% 0;width:34px;height:auto;background:#fff;opacity:.3;transform:translateX(-90px) skewX(-20deg);animation:blik 7s 2s ease-in-out infinite;pointer-events:none}
+@keyframes blik{0%{transform:translateX(-90px) skewX(-20deg)}14%,100%{transform:translateX(760px) skewX(-20deg)}}
+.xq{border:0;padding:0;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:26px;background:#fff;color:#15181E;overflow:auto;overscroll-behavior:contain;margin:auto}.xq::backdrop{background:rgba(12,20,34,.62)}
+.xq .in{padding:26px 24px 24px;text-align:center;position:relative}.xq img{display:block;margin:0 auto 14px;height:210px;width:auto;max-width:100%;border-radius:12px;object-fit:contain}
+.xq h2{font:600 28px/1.12 Oswald,sans-serif;margin:0 0 8px;color:#15181E;text-align:center;hyphens:manual}.xq p{margin:0 0 16px;font-size:16.5px;line-height:1.4;color:#454B56}.xq .btn{width:100%}.xq .btn svg{width:18px;height:18px;flex:none}.xq .aft{margin:10px 0 0;font-size:14.5px;color:#5b616b}
+.xq .xc{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:#EEF1F5;color:#15181E;display:grid;place-items:center;cursor:pointer;transition:background .2s}.xq .xc:hover{background:#DCE2EA}.xq .xc svg{width:20px;height:20px}
+.xq[open]{animation:xqi .35s cubic-bezier(.2,1.2,.4,1)}@keyframes xqi{from{transform:translateY(24px) scale(.96)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){.xq[open]{animation:none}}
+.btn:not(.ghost,.white,.sm){box-shadow:inset 0 -4px 0 rgba(120,8,32,.32)}.btn:active{translate:0 2px;box-shadow:inset 0 2px 0 rgba(0,0,0,.14)}
+.hbtns .pts{margin-top:4px}.hbtns .aft{margin:0;color:var(--ink2)}
+.seven{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.seven a{display:block;padding:0;overflow:hidden;position:relative}.seven img{display:block;width:100%;height:auto;aspect-ratio:720/411;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.seven a>span{display:block;padding:9px 11px 11px;hyphens:manual;-webkit-hyphens:manual}.seven a .ic{display:none}.seven em{display:block;font-style:normal;font-weight:600;line-height:1.2}
+@media(max-width:833px){.seven a:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;align-items:center}.seven a:last-child img{border-bottom:0;border-right:1px solid var(--line)}}
+@media(min-width:834px){.seven{grid-template-columns:repeat(8,minmax(0,1fr));gap:14px}.seven a,.seven a:last-child{grid-column:span 2}.seven a:nth-child(5){grid-column:2/span 2}.seven a>span{padding:12px 14px 14px}}
+.rx .rm{grid-template-columns:132px minmax(0,1fr)}.rx .rm img{width:132px;height:auto;aspect-ratio:720/411;border-radius:10px;border:1px solid var(--line)}.rx .rm b{font-size:24px;overflow-wrap:anywhere}
+@media(min-width:834px){.rx .rm{grid-template-columns:210px minmax(0,1fr)}.rx .rm img{width:210px}.rx .rm b{font-size:28px}}
+@media(max-width:833px){.lead-l{margin-top:14px}}
+@media(min-width:834px) and (max-width:1199px){.rx .rm{grid-template-columns:130px minmax(0,1fr)}.rx .rm img{width:130px}.rx .rm b{font-size:23px}.seven a>span{padding:10px 9px 12px}.seven b{font-size:15.5px;letter-spacing:-.02em}.seven em,.seven small{font-size:14px}}
+@media(min-width:834px){.stage{min-height:830px}.hdoc{height:690px}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol></svg>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Stellas</a>
+    <a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30"><span class="nm">Stellas<small>немецкий A0–C1</small></span></a>
     <span class="sp"></span>
+    <a class="tgi" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener" aria-label="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></a>
     <details class="toc"><summary class="pill" aria-label="Разделы"><svg class="ic"><use href="#i-map"/></svg><span class="lbl">Разделы</span></summary><nav class="menu" id="tocMenu"></nav></details>
     <i class="prog" id="prog"></i>
   </div>
@@ -346,10 +373,12 @@ section[id]{scroll-margin-top:50px}
         <div class="hdoc"><img class="doc" src="media/doctor.webp" alt="Врач в белом халате" width="760" height="1422" fetchpriority="high"></div>
         <div class="dbub"><span class="tx"><b lang="de">Wo tut es weh?</b><small>Где болит?</small></span><button class="say" type="button" data-say="Wo tut es weh?" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
       </div>
-      <p class="lead-l">Немецкий бесплатно: <b>один сайт на каждый навык.</b> Найди, что болит именно у тебя, и начни с этого.</p>
+      <p class="lead-l"><b>Подтяни немецкий бесплатно:</b> один сайт на каждый навык и 15 минут в день.</p>
       <div class="hbtns">
-        <a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a>
+        <a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>2,3 МБ</small></a>
         <a class="btn ghost" href="#karta">Где у меня болит?<svg class="ic"><use href="#i-arrow-down"/></svg></a>
+        <p class="aft">PDF скачается сразу. Почту не спрошу.</p>
+        <ul class="pts"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>К каждому сайту четыре шага</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Уровень и рабочая ссылка</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>План на неделю</span></li></ul>
       </div>
     </div>
   </div>
@@ -368,8 +397,8 @@ section[id]{scroll-margin-top:50px}
       </div>
       <div class="rx" id="rx" aria-live="polite"></div>
     </div>
-    <div class="seven stg"><a href="https://www.nachrichtenleicht.de/" target="_blank" rel="noopener"><img src="media/e-books.webp" alt="" width="36" height="36"><span><b>Чтение:</b> Nachrichtenleicht<small>новости простым языком</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://learngerman.dw.com/de/deutsch-lernen/s-9095" target="_blank" rel="noopener"><img src="media/e-ear.webp" alt="" width="36" height="36"><span><b>Слух:</b> Deutsche Welle<small>курсы и медленные новости</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.dwds.de/" target="_blank" rel="noopener"><img src="media/e-chat.webp" alt="" width="36" height="36"><span><b>Слова:</b> DWDS<small>словарь с примерами</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://grammis.ids-mannheim.de/fragen" target="_blank" rel="noopener"><img src="media/e-puzzle.webp" alt="" width="36" height="36"><span><b>Грамматика:</b> Grammis<small>справочник по правилам</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://forvo.com/languages/de/" target="_blank" rel="noopener"><img src="media/e-mic.webp" alt="" width="36" height="36"><span><b>Произношение:</b> Forvo<small>слова голосами носителей</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://languagetool.org/de" target="_blank" rel="noopener"><img src="media/e-memo.webp" alt="" width="36" height="36"><span><b>Письмо:</b> LanguageTool<small>проверка текста</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.goethe.de/de/spr/prf/ueb.html" target="_blank" rel="noopener"><img src="media/e-trophy.webp" alt="" width="36" height="36"><span><b>Экзамен:</b> Goethe-Institut<small>пробные варианты</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
-    <div class="pdfb rv"><img src="media/pdf.webp" alt="Обложка PDF “7 сайтов”" width="360" height="640" loading="lazy"><div><b>Рецепт на неделю лежит в PDF</b><p>К каждому сайту четыре шага, уровень и рабочая ссылка.</p></div><a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a></div>
+    <div class="seven stg"><a href="https://www.nachrichtenleicht.de/" target="_blank" rel="noopener"><img src="media/site-1.webp" alt="Страница сайта Nachrichtenleicht" width="720" height="411" loading="lazy"><span><b>Nachrichtenleicht</b><em>Чтение</em><small>новости простым языком</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://learngerman.dw.com/de/deutsch-lernen/s-9095" target="_blank" rel="noopener"><img src="media/site-2.webp" alt="Страница сайта Deutsche Welle" width="720" height="411" loading="lazy"><span><b>Deutsche Welle</b><em>Слух</em><small>курсы и медленные новости</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.dwds.de/" target="_blank" rel="noopener"><img src="media/site-3.webp" alt="Страница сайта DWDS" width="720" height="411" loading="lazy"><span><b>DWDS</b><em>Слова</em><small>словарь с примерами</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://grammis.ids-mannheim.de/fragen" target="_blank" rel="noopener"><img src="media/site-4.webp" alt="Страница сайта Grammis" width="720" height="411" loading="lazy"><span><b>Grammis</b><em>Грамматика</em><small>справочник по правилам</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://forvo.com/languages/de/" target="_blank" rel="noopener"><img src="media/site-5.webp" alt="Страница сайта Forvo" width="720" height="411" loading="lazy"><span><b>Forvo</b><em>Произношение</em><small>слова голосами носителей</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://languagetool.org/de" target="_blank" rel="noopener"><img src="media/site-6.webp" alt="Страница сайта LanguageTool" width="720" height="411" loading="lazy"><span><b>LanguageTool</b><em>Письмо</em><small>проверка текста</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.goethe.de/de/spr/prf/ueb.html" target="_blank" rel="noopener"><img src="media/site-7.webp" alt="Страница сайта Goethe-Institut" width="720" height="411" loading="lazy"><span><b>Goethe-Institut</b><em>Экзамен</em><small>пробные варианты</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <div class="pdfb rv"><img src="media/pdf.webp" alt="Обложка PDF “7 сайтов”" width="360" height="640" loading="lazy"><div><b>Рецепт на неделю лежит в PDF</b><p>К каждому сайту четыре шага, уровень и рабочая ссылка.</p></div><a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>2,3 МБ</small></a></div>
   </div>
 </section>
 
@@ -393,7 +422,7 @@ section[id]{scroll-margin-top:50px}
   <div class="wrap duo">
     <div>
       <h2 class="h2">Один навык скачет. <b>Шесть лежат</b></h2>
-      <p class="lede">Представь кассу. Тебя о чем-то спросили, сзади очередь. Нужны сразу слух, слова, грамматика и произношение. А натренировано у тебя только чтение.</p>
+      <p class="lede">Представь кассу. Тебя о чем-то спросили, сзади очередь. Нужны сразу слух, слова и произношение. А натренировано только чтение.</p>
     </div>
     <div class="mon rv" id="mon1"><div class="mrow live"><span>Чтение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0"/></svg></div><div class="mrow"><span>Слух</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Слова</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Грамматика</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Произношение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Письмо</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Экзамен</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div></div>
   </div>
@@ -401,7 +430,7 @@ section[id]{scroll-margin-top:50px}
     <div class="turn rv">
       <div class="r7" id="r7"><span><img src="media/e-books.webp" alt="Чтение" width="32" height="32"></span><span><img src="media/e-ear.webp" alt="Слух" width="32" height="32"></span><span><img src="media/e-chat.webp" alt="Слова" width="32" height="32"></span><span><img src="media/e-puzzle.webp" alt="Грамматика" width="32" height="32"></span><span><img src="media/e-mic.webp" alt="Произношение" width="32" height="32"></span><span><img src="media/e-memo.webp" alt="Письмо" width="32" height="32"></span><span><img src="media/e-trophy.webp" alt="Экзамен" width="32" height="32"></span><span class="q">?</span></div>
       <b>А кто с тобой поговорит?</b>
-      <p>Посчитай еще раз: в списке семь навыков, а разговора среди них нет. Сайты хорошие, я сама советую все семь. Но связать их в один план тебе придется самой, каждый вечер заново.</p>
+      <p>В списке семь навыков, а разговора среди них нет.</p><p>Сайты хорошие, я сама советую все семь. Но в один план их связываешь ты. Каждый вечер заново.</p>
     </div>
     <p class="punch">Ты не ленивая. Тебе дали семь лекарств и <b class="t-red">ни одного рецепта.</b></p>
   </div>
@@ -471,8 +500,9 @@ section[id]{scroll-margin-top:50px}
         <ul class="tl2"><li><svg class="ic"><use href="#i-check"/></svg>Гайды и карта B1–C1</li><li><svg class="ic"><use href="#i-check"/></svg>Интерактивные гайды и чат с ИИ</li></ul>
         <div class="sums"><span class="tsum">20 €</span></div><p class="once">один платеж, доступ навсегда</p><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять B1–C1</a></div>
     </div>
+    <p class="aft">Кнопка откроет страницу оплаты. Там выбираешь тариф.</p>
     <div class="faq2">
-      <details open><summary>Зачем платить, если есть семь бесплатных сайтов?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Если план ты держишь сама, хватит и их. Платформа нужна, когда хочется открыть одну страницу и сразу видеть тему, слова к ней, упражнения и ответы.</p></details>
+      <details open><summary>Зачем платить, если есть семь бесплатных сайтов?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Держишь план сама? Хватит и их. На платформе порядок уже готов: тема, слова, упражнения и ответы рядом.</p></details>
       <details><summary>У меня болит только один навык. Подойдет?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Да. Гайды открыты все сразу, начинай с нужного раздела.</p></details>
       <details><summary>Это подписка?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Нет. Один платеж, доступ навсегда, обновления бесплатные.</p></details>
       <details><summary>Говорить тоже научусь?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>На B1–C1 есть диалоги и чат с ИИ-собеседником. На A0–A2 слова и фразы можно слушать и повторять вслух.</p></details>
@@ -485,12 +515,13 @@ section[id]{scroll-margin-top:50px}
   <div class="wrap"><div class="blue-panel">
     <h2 class="h2">Рецепт выписан. <b>Начни сегодня</b></h2>
     <p>Первая тема уже ждет на карте. Если пока рано, забери PDF с семью сайтами.</p>
-    <div class="fb"><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Получить доступ</a><a class="btn white" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a></div>
+    <div class="fb"><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Получить доступ</a><a class="btn white" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>2,3 МБ</small></a></div>
     <div class="dcut"><img src="media/doctor.webp" alt="" width="760" height="1422" loading="lazy"></div>
   </div></div>
 </section>
 </main>
-<footer class="foot"><div class="wrap"><a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Stellas</a><a href="#karta">7 сайтов</a><a href="#recept">Платформа</a><a href="#prices">Тарифы</a><span>2026</span></div></footer>
+<dialog class="xq" id="xq" aria-labelledby="xqh"><div class="in"><button class="xc" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button><img src="media/pdf.webp" alt="" width="360" height="640" loading="lazy"><h2 id="xqh">Возьми рецепт с собой</h2><p>Семь сайтов, к каждому четыре шага и план на неделю.</p><a class="btn" href="Stellas_navyki.pdf" download><svg class="ic" aria-hidden="true"><use href="#i-file-text"/></svg>Скачать PDF</a><p class="aft">Файл скачается сразу. Почту не спрошу.</p></div></dialog>
+<footer class="foot"><div class="wrap"><a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Stellas</a><a href="#karta">7 сайтов</a><a href="#recept">Платформа</a><a href="#prices">Тарифы</a><a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">Telegram</a><span>2026</span></div></footer>
 
 <script>
 function xInit(){
@@ -516,8 +547,8 @@ $('#hots').innerHTML=SK.map(function(s,i){return '<g class="hot2" tabindex="0" r
 var rx=$('#rx'),touched=false;
 function show(i,user){
   var s=SK[i];$$('.hot2').forEach(function(h,k){h.classList.toggle('on',k===i)});
-  rx.innerHTML='<div class="rq">“'+s[4]+'”</div><div class="rm"><img src="media/'+s[3]+'.webp" alt="" width="60" height="60"><div><b>'+s[1]+'</b><em>'+s[0]+'. '+s[6]+'</em></div><p>'+s[5]+'</p><a class="btn" href="'+s[2]+'" target="_blank" rel="noopener">Открыть '+s[1]+'<svg class="ic"><use href="#i-arrow-right"/></svg></a></div>';
-  if(G){gsap.fromTo(rx,{rotation:user?-1.500:0,y:14},{rotation:0,y:0,duration:.5,ease:'back.out(2)'});gsap.fromTo($('img',rx),{scale:.4,rotation:-25},{scale:1,rotation:0,duration:.6,ease:'back.out(2.500)'})}
+  rx.innerHTML='<div class="rq">“'+s[4]+'”</div><div class="rm"><img src="media/site-'+(i+1)+'.webp" alt="Страница сайта '+s[1]+'" width="720" height="411"><div><b>'+s[1]+'</b><em>'+s[0]+'. '+s[6]+'</em></div><p>'+s[5]+'</p><a class="btn" href="'+s[2]+'" target="_blank" rel="noopener">Открыть '+s[1]+'<svg class="ic"><use href="#i-arrow-right"/></svg></a></div>';
+  if(G){gsap.fromTo(rx,{rotation:user?-1.500:0,y:14},{rotation:0,y:0,duration:.5,ease:'back.out(2)'});gsap.fromTo($('img',rx),{scale:.7,rotation:-6},{scale:1,rotation:0,duration:.6,ease:'back.out(2)'})}
 }
 show(0);
 $$('.hot2').forEach(function(h,i){h.addEventListener('click',function(){show(i,1)});h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i,1)}})});
@@ -554,6 +585,19 @@ gsap.from('.dcut img',{yPercent:30,ease:'none',scrollTrigger:{trigger:'.dcut',st
 addEventListener('load',function(){ScrollTrigger.refresh()});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',xInit);else xInit();
+/* окно при уходе: один раз за визит, не поверх оплаты и не после скачивания */
+(function(){
+  var d=document.getElementById('xq'),K='xq'+location.pathname,off=false,anchor=0;if(!d||!d.showModal)return;
+  try{off=!!sessionStorage.getItem(K)}catch(e){}
+  function done(){off=true;try{sessionStorage.setItem(K,'1')}catch(e){}}
+  function payNear(){return Array.prototype.some.call(document.querySelectorAll('a[href*="lava.top"]'),function(a){var r=a.getBoundingClientRect();return r.width&&r.bottom>0&&r.top<innerHeight})}
+  function open(){if(off||d.open||document.querySelector('.sheet.open,.toc[open],.mn[open]')||payNear())return;done();d.showModal()}
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.charAt(0)==='#')anchor=Date.now();if(/lava\.top|\.pdf$/.test(h)){done();if(d.open)setTimeout(function(){d.close()},50)}});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.xc'))d.close()});
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches)document.documentElement.addEventListener('mouseleave',function(e){if(e.clientY<=0)open()});
+  else{var ly=scrollY,lt=Date.now(),deep=false,up=0;addEventListener('scroll',function(){var y=scrollY,t=Date.now(),m=document.documentElement.scrollHeight-innerHeight;if(m>0&&y/m>.6)deep=true;
+    if(t-lt>200||y>ly)up=0;if(y<ly)up+=ly-y;ly=y;lt=t;if(deep&&up>innerHeight*.9&&t-anchor>2500)open()},{passive:true})}
+})();
 </script>
 </body>
 </html>
