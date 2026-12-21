@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>7 бесплатных сайтов для немецкого: по одному на навык | Stellas</title>
+<meta name="description" content="Один бесплатный сайт на каждый навык: чтение, слух, слова, грамматика, произношение, письмо, экзамен. Найди, что болит, и начни с этого.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="7 бесплатных сайтов для немецкого">
+<meta property="og:description" content="Один бесплатный сайт на каждый навык: чтение, слух, слова, грамматика, произношение, письмо, экзамен. Найди, что болит, и начни с этого.">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/stellas-navyki/">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/stellas-navyki/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#FDFDFD">
+<link rel="icon" href="media/logo.webp">
+<style>@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 700;font-display:swap;src:url(assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 200 700; font-display: swap; src: url(assets/fonts/oswald-cyrillic.woff2) format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Oswald'; font-style: normal; font-weight: 200 700; font-display: swap; src: url(assets/fonts/oswald-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
+<style>
+:root{--bg:#FDFDFD; --soft:#F3F6FA; --card:#fff; --ink:#15181E; --ink2:#454B56; --mute:#868C97; --line:#E5E9F0;
+  --blue:#3A80EC; --blue-d:#2766C9; --blue-l:#EAF2FE; --navy:#1C5A93;
+  --red:#E62B4C; --red-d:#C61F3D; --peach:#F9C6A4; --peach-l:#FDEADC;
+  --der:#2766C9; --die:#E62B4C; --das:#139A63; --case:#B4561E;
+  --r:18px; --R:28px; --gut:16px; --max:1180px;
+  --sh:0 10px 30px rgba(22,44,84,.08); --sh2:0 16px 40px rgba(22,44,84,.14);}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+main{overflow-x:clip;position:relative}
+img,video,svg{max-width:100%}
+a{color:var(--blue-d);text-decoration:none;transition:color .2s}
+a:hover{color:var(--red)}
+button{font:inherit;color:inherit;cursor:pointer}
+[lang=de]{hyphens:manual;-webkit-hyphens:manual}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut);position:relative}
+@media(min-width:834px){:root{--gut:32px}
+body{font-size:18px}}
+section{padding:64px 0;position:relative}
+@media(min-width:834px){section{padding:96px 0}}
+.ic{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.rings{position:absolute;pointer-events:none;border-radius:50%;border:34px solid #F1F3F6;z-index:0}
+.rings::after{content:"";position:absolute;inset:40px;border-radius:50%;border:24px solid #F4F6F8}
+.r1{width:420px;height:420px;right:-210px;top:40px}
+.r2{width:300px;height:300px;left:-170px;bottom:30px}
+section>.wrap{z-index:1}
+h1,h2,h3{margin:0;text-transform:none;font-weight:400}
+.h2{font:300 clamp(34px,8.2vw,74px)/1.04 Oswald,sans-serif;color:var(--navy);letter-spacing:.005em;text-align:center;margin-bottom:14px}
+.h2 .wd{display:inline-block}
+.h2 b{font-weight:600;color:var(--blue)}
+.lede{color:var(--ink2);max-width:760px;margin:0 auto 34px;text-align:center;font-size:clamp(17px,2.1vw,20px)}
+.h3{font:600 clamp(22px,3.4vw,30px)/1.15 Oswald,sans-serif;color:var(--ink);margin-bottom:8px}
+.t-blue{color:var(--blue)}
+.t-red{color:var(--red)}
+p{margin:0 0 12px}
+.center{text-align:center}
+.mt{margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border:0;border-radius:999px;background:var(--red);color:#fff;font:600 14px/1 Onest;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 8px 18px rgba(198,31,61,.18);transition:background .2s,scale .2s,box-shadow .2s;text-align:center}
+.btn:hover{background:var(--red-d);color:#fff;scale:1.03;box-shadow:0 12px 24px rgba(198,31,61,.24)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--blue);color:var(--blue-d);background:var(--blue-l)}
+.btn.white{background:#fff;color:var(--blue-d);box-shadow:none}
+.btn.white:hover{background:var(--peach-l);color:var(--red-d)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:12px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-size:15px;line-height:1;transition:border-color .2s,background .2s,color .2s}
+.pill:hover{border-color:var(--blue);background:var(--blue-l);color:var(--blue-d)}
+.pill.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.say{width:38px;height:38px;border-radius:50%;border:0;background:var(--blue-l);color:var(--blue-d);display:inline-grid;place-items:center;flex:none;transition:background .2s,color .2s,scale .2s;vertical-align:middle}
+.say:hover{background:var(--blue);color:#fff;scale:1.08}
+.say.talk{background:var(--red);color:#fff}
+.say .ic{width:18px;height:18px}
+.nosay .say{display:none}
+.card{background:var(--card);border:1px solid #EDF0F5;border-radius:var(--r);box-shadow:var(--sh);padding:22px;transition:translate .25s,box-shadow .25s,border-color .25s;position:relative}
+.card:hover{translate:0 -4px;box-shadow:var(--sh2);border-color:#DCE6F5}
+.blue-panel{background:var(--blue);color:#fff;border-radius:var(--R);padding:28px var(--gut);position:relative;overflow:hidden}
+@media(min-width:834px){.blue-panel{padding:44px}}
+.grid{display:grid;gap:16px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;display:inline-grid;place-items:center;font:500 16px/1 Oswald;flex:none}
+.top{position:sticky;top:0;z-index:50;background:rgba(253,253,253,.96);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);font:600 18px/1 Oswald;letter-spacing:.02em}
+.logo img{width:30px;height:30px;border-radius:8px}
+.logo:hover{color:var(--blue-d)}
+.top .sp{flex:1}
+.prog{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0)}
+.toc{position:relative}
+.top .pill,.top .btn,.logo{white-space:nowrap}
+@media(max-width:520px){.toc .lbl,.logo .dt{display:none}
+.toc summary{width:42px;padding:0}
+.top .btn.sm{padding:0 14px;font-size:11px;letter-spacing:.05em}}
+.toc summary{list-style:none;cursor:pointer}
+.toc summary::-webkit-details-marker{display:none}
+.toc .menu{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh2);padding:8px;width:min(300px,86vw);display:grid}
+.toc .menu a{padding:10px 12px;border-radius:10px;color:var(--ink);display:flex;gap:10px;align-items:center;font-size:15px}
+.toc .menu a:hover{background:var(--blue-l);color:var(--blue-d)}
+.toc .menu a .num{width:26px;height:26px;font-size:13px}
+.toc .menu a.cur{color:var(--blue-d)}
+.punch{max-width:760px;margin:30px auto 0;text-align:center;font:500 clamp(20px,2.6vw,26px)/1.3 Onest}
+@keyframes pul{from{scale:.6;opacity:.7}to{scale:2;opacity:0}}
+html.gs .track{animation:none}
+.card .cimg,.chat .cimg{max-width:none}
+.card .cimg{display:block;width:calc(100% + 44px);margin:-22px -22px 16px;aspect-ratio:16/7;object-fit:cover;border-radius:var(--r) var(--r) 0 0}
+.h2{font-weight:200;font-size:clamp(40px,9.6vw,98px);line-height:1;letter-spacing:.005em;margin-bottom:18px}
+.h2 b{font-weight:inherit;color:inherit}
+.h2.on-blue,.lede.on-blue{color:#fff}
+.lede.on-blue{opacity:.92}
+.i3{width:78px;height:78px;border-radius:50%;background:var(--blue);display:grid;place-items:center;position:relative;margin:0 0 14px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.08)}
+.i3 img{width:64px;height:64px;translate:7px -7px;filter:drop-shadow(0 6px 8px rgba(10,30,70,.22))}
+.i3.red{background:var(--red)}
+.i3.big{width:104px;height:104px;margin:0 auto 16px}
+.i3.big img{width:88px;height:88px;translate:9px -9px}
+.i3 em{position:absolute;top:-2px;left:-4px;min-width:30px;height:30px;border-radius:15px;background:var(--red);color:#fff;font:600 14px/30px Onest;font-style:normal;text-align:center;padding:0 7px;z-index:1}
+.hero2{padding:28px 0 30px;overflow:hidden}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center}
+.giant{font:200 clamp(92px,25vw,300px)/.86 Oswald,sans-serif;color:var(--navy);text-align:center;letter-spacing:-.01em;margin:0;white-space:nowrap;position:relative;z-index:0}
+.giant span{display:inline-block}
+.photo-wrap{position:relative;z-index:1;width:min(330px,74vw);margin-top:-14%}
+.doc{display:block;width:100%;height:auto}
+.rbadge{position:absolute;z-index:2;width:98px;height:98px;border-radius:50%;background:#fff;box-shadow:var(--sh2);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.1;transition:scale .25s}
+.rbadge:hover{scale:1.06}
+.rbadge img{width:32px;height:32px;margin-bottom:4px}
+.rbadge b{font:500 15px/1.1 Oswald;color:var(--navy)}
+.rbadge small{font-size:11px;color:var(--mute)}
+.rb1{left:0;top:30%}
+.rb2{right:0;top:30%}
+.lead-l{font-size:19px;line-height:1.4;text-align:center;max-width:420px;margin:20px auto 0;color:var(--ink2)}
+.lead-l b{color:var(--ink)}
+.dbub{position:absolute;z-index:3;left:-14%;top:38%;width:220px;background:#fff;border-radius:18px 18px 18px 4px;padding:10px 12px;display:flex;gap:8px;align-items:center;box-shadow:var(--sh2);font-size:14px}
+.dbub .tx{flex:1}
+.dbub b{display:block}
+.dbub small{color:var(--mute)}
+@media(min-width:834px){.stage{display:block;min-height:690px}
+.giant{position:absolute;left:0;right:0;top:0}
+.photo-wrap{position:absolute;left:50%;bottom:0;translate:-50% 0;width:410px;margin:0}
+.rbadge{width:118px;height:118px}
+.rbadge img{width:40px;height:40px}
+.rbadge b{font-size:18px}
+.rbadge small{font-size:12px}
+.rb1{left:15%;top:250px}
+.rb2{right:15%;top:250px}
+.lead-l{position:absolute;left:0;top:430px;width:300px;text-align:left;margin:0;font-size:21px}
+.dbub{width:240px}}
+@media(min-width:1200px){.rb1{left:18%}
+.rb2{right:18%}}
+@media(max-width:833px){.dbub{display:none}}
+@media(min-width:834px){.stage{min-height:780px}
+.photo-wrap{width:372px}
+.lead-l{top:470px}
+.rb1,.rb2{top:300px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.anam{display:grid;gap:18px}
+@media(min-width:834px){.anam{grid-template-columns:1.1fr .9fr;align-items:stretch}}
+.chk{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:10px;transition:border-color .2s,background .2s}
+.chk:hover{border-color:var(--blue);background:var(--blue-l)}
+.chk .bx{width:26px;height:26px;border-radius:8px;border:2px solid #C9D3E2;display:grid;place-items:center;flex:none;color:#fff;transition:background .2s,border-color .2s}
+.chk .bx .ic{width:16px;height:16px;opacity:0}
+.chk.on{border-color:var(--blue);background:var(--blue-l)}
+.chk.on .bx{background:var(--blue);border-color:var(--blue)}
+.chk.on .bx .ic{opacity:1}
+.diag{background:var(--blue);color:#fff;border-radius:var(--R);padding:26px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.diag .h3{color:#fff}
+.diag .meter{height:10px;border-radius:10px;background:rgba(255,255,255,.2);overflow:hidden}
+.diag .meter i{display:block;height:100%;width:0;background:var(--peach);transition:width .5s}
+.diag .res{font:600 20px/1.35 Onest}
+.diag small{opacity:.85;font-size:15px}
+.rezept{background:#fff;border-radius:var(--R);box-shadow:var(--sh2);overflow:hidden;margin-top:30px}
+.rezept .rh{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px 22px;background:var(--peach-l);border-bottom:2px dashed #F3C3A2}
+.rezept .rh b{font:600 26px/1 Oswald;color:var(--red-d);letter-spacing:.02em}
+.rezept .rh span{font-size:14px;color:var(--case)}
+.rezept .rb{display:grid;gap:0}
+@media(min-width:834px){.rezept .rb{grid-template-columns:240px 1fr}}
+.rezept .rl{padding:18px 22px;background:var(--soft);display:grid;gap:12px;align-content:start}
+.rezept .rl div small{display:block;color:var(--mute);font-size:13px}
+.rezept .rl div b{font-size:17px}
+.rezept ul{list-style:none;margin:0;padding:18px 22px;display:grid;gap:12px}
+@media(min-width:834px){.rezept ul{grid-template-columns:1fr 1fr}}
+.rezept li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.rezept li .icirc{width:42px;height:42px;margin:0;flex:none}
+.rezept li .icirc .ic{width:20px;height:20px}
+.rezept li b{display:block}
+.rezept .rf{padding:14px 22px;border-top:1px solid var(--line);font-size:15px;color:var(--ink2);display:flex;gap:10px;align-items:center}
+.rezept .rf .ic{color:var(--red);width:20px;height:20px}
+.counters{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+@media(min-width:834px){.counters{grid-template-columns:repeat(4,1fr)}}
+.counters .card{text-align:center;padding:22px 12px}
+.counters .count{font:600 clamp(40px,6vw,58px)/1 Oswald;color:var(--blue);display:block;margin-bottom:6px}
+.counters small{color:var(--ink2);font-size:15px;display:block}
+.bw{background:#fff;border-radius:16px;box-shadow:var(--sh);overflow:hidden;border:1px solid var(--line);transition:translate .25s,box-shadow .25s;margin:0}
+.bw:hover{translate:0 -4px;box-shadow:var(--sh2)}
+.bw .bar3{display:flex;gap:6px;align-items:center;padding:9px 12px;background:var(--soft);border-bottom:1px solid var(--line)}
+.bw .bar3 i{width:9px;height:9px;border-radius:50%;background:#D5DAE2}
+.bw .bar3 i:first-child{background:#F3A6B3}
+.bw .bar3 span{margin-left:8px;font-size:12px;color:var(--mute);background:#fff;border-radius:6px;padding:3px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw img,.bw video{display:block;width:100%;height:auto;aspect-ratio:900/589;object-fit:cover;object-position:top;background:var(--soft)}
+.bw figcaption{padding:10px 14px;font-size:15px;color:var(--ink2)}
+.bw.big video{aspect-ratio:900/532}
+.tariffs{display:grid;gap:18px;margin-top:20px;align-items:start}
+@media(min-width:834px){.tariffs{grid-template-columns:repeat(3,1fr)}}
+.tcard{background:#fff;border:1px solid #EDF0F5;border-radius:var(--r);box-shadow:var(--sh);padding:26px 22px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;transition:translate .25s,box-shadow .25s}
+.tcard:hover{translate:0 -4px;box-shadow:var(--sh2)}
+.tcard.hot{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(min-width:834px){.tcard.hot{margin-top:-14px}}
+.pbox{position:relative;width:150px;height:120px;margin:4px auto 12px}
+.pbox .fr{position:absolute;left:0;bottom:0;width:118px;height:98px;background:var(--blue);border-radius:6px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 14px 24px rgba(10,30,70,.22)}
+.pbox .fr b{font:700 26px/1 Oswald}
+.pbox .fr small{font-size:10px;opacity:.85;margin-top:4px}
+.pbox .tp{position:absolute;left:8px;bottom:98px;width:118px;height:18px;background:#7FB0F7;transform:skewX(-45deg);transform-origin:0 100%;border-radius:4px 4px 0 0}
+.pbox .sd{position:absolute;left:118px;bottom:0;width:18px;height:98px;background:var(--blue-d);transform:skewY(-45deg);transform-origin:0 100%;border-radius:0 4px 4px 0}
+.pbox.w .fr{background:#fff;color:var(--blue-d)}
+.pbox.w .tp{background:#EAF2FE}
+.pbox.w .sd{background:#C9DCF8}
+.tt{font:700 clamp(20px,2.4vw,24px)/1.15 Onest;color:var(--blue-d);margin:0}
+.tcard.hot .tt{color:#fff}
+.ts{color:var(--blue);font-weight:600;font-size:15px;margin:0}
+.tcard.hot .ts{color:var(--peach)}
+.tl2{list-style:none;padding:0;margin:8px 0;display:grid;gap:10px;text-align:left;font-size:15px;width:100%}
+.tl2 li b{display:block}
+.tcard.hot .tl2{color:#fff}
+.told{text-decoration:line-through;color:var(--mute);font:500 22px/1 Oswald}
+.tcard.hot .told{color:rgba(255,255,255,.7)}
+.tsum{font:700 52px/1 Oswald;color:var(--ink)}
+.tcard.hot .tsum{color:#fff}
+.tcard .btn{width:100%}
+.tcard.hot .btn{background:#fff;color:var(--red)}
+.tcard.hot .btn:hover{background:var(--peach-l)}
+.tcard .pill{width:100%;justify-content:center}
+.tcard.hot .pill{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.rezept li .i3{width:48px;height:48px;margin:0;flex:none}
+.rezept li .i3 img{width:40px;height:40px;translate:5px -5px}
+.diag .i3{margin:0;width:62px;height:62px;background:var(--peach)}
+.diag .i3 img{width:52px;height:52px}
+.phone{width:240px;max-width:72vw;margin:0 auto;border-radius:38px;background:#111;padding:10px;box-shadow:var(--sh2);position:relative}
+.phone::before{content:"";position:absolute;top:16px;left:50%;translate:-50% 0;width:70px;height:18px;border-radius:12px;background:#111;z-index:2}
+.phone video{display:block;width:100%;aspect-ratio:400/712;border-radius:30px;object-fit:cover;background:#222}
+/* ===== навыки ===== */
+.btn{text-transform:none;letter-spacing:0;font-size:17px;padding:0 26px;box-shadow:none}
+.btn:hover{box-shadow:none}.btn.sm{font-size:15px}.btn small{font-weight:500;font-size:14px;opacity:.9}
+h1,h2,h3,.btn,.lead-l,.lede,.sc,.chk{hyphens:manual;-webkit-hyphens:manual}
+.giant{font-size:clamp(84px,27vw,290px)}.giant b{font-weight:600;color:var(--blue)}
+.lead-l{color:var(--ink)}
+.hbtns{display:flex;flex-direction:column;gap:10px;width:100%;max-width:420px;margin-top:16px}
+.hdoc{height:330px;overflow:hidden}
+.hdoc .doc{height:auto}
+.top .btn.sm{background:var(--blue-l);color:var(--blue-d)}.top .btn.sm:hover{background:var(--blue);color:#fff}
+/* карта */
+.mapw{display:grid;gap:14px}
+.fig2{background:var(--blue-l);border-radius:var(--R);padding:6px 6px 0;overflow:hidden}
+.fig2 svg{display:block;width:100%;max-width:460px;margin:0 auto}
+.fig2 .sil2{fill:#fff}
+.hot2{cursor:pointer;outline:none}
+.hot2 circle.k{fill:var(--blue);stroke:#fff;stroke-width:3;transition:fill .2s}
+.hot2:hover circle.k,.hot2:focus-visible circle.k{fill:var(--navy)}.hot2.on circle.k{fill:var(--red)}
+.hot2 text{fill:#fff;font:600 17px Onest;text-anchor:middle;pointer-events:none}
+.hot2 .hit{fill:transparent}
+.hot2 .p{fill:none;stroke:var(--blue);stroke-width:2.500;animation:pul 2.4s ease-out infinite;transform-origin:center;transform-box:fill-box}
+.hot2.on .p{stroke:var(--red)}
+.hot2:nth-child(2n) .p{animation-delay:.8s}
+.rx{background:#fff;border-radius:24px;box-shadow:var(--sh2);overflow:hidden}
+.rx .rq{background:var(--peach-l);color:var(--red-d);font-weight:600;padding:12px 18px;border-bottom:2px dashed #F3C3A2;line-height:1.35}
+.rx .rm{padding:16px 18px 18px;display:grid;grid-template-columns:60px minmax(0,1fr);gap:4px 14px;align-items:center}
+.rx .rm img{width:60px;height:60px}
+.rx .rm b{font:600 28px/1.1 Oswald,sans-serif;color:var(--navy);display:block}
+.rx .rm em{font-style:normal;color:var(--blue-d);font-weight:600;font-size:16px}
+.rx .rm p{grid-column:1/-1;margin:8px 0 12px;line-height:1.45}
+.rx .rm .btn{grid-column:1/-1}
+.seven{display:grid;gap:8px;margin-top:18px}
+.seven a{display:grid;grid-template-columns:36px minmax(0,1fr) 20px;gap:12px;align-items:center;background:#fff;border:1px solid #EDF0F5;border-radius:16px;padding:9px 14px;color:var(--ink);box-shadow:var(--sh);line-height:1.25;transition:translate .25s,background .25s}
+.seven a:hover{translate:0 -3px;background:var(--blue-l);color:var(--ink)}
+.seven img{width:36px;height:36px}.seven b{color:var(--blue-d)}.seven small{display:block;font-size:14px;color:var(--ink2)}.seven .ic{color:var(--blue);width:18px;height:18px}
+.pdfb{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:center;background:var(--blue);color:#fff;border-radius:var(--R);padding:18px;margin-top:18px}
+.pdfb img{width:100%;height:auto;border-radius:10px;border:2px solid #fff;transition:rotate .3s}.pdfb:hover img{rotate:-4deg}
+.pdfb b{font:600 25px/1.12 Oswald,sans-serif;display:block;margin-bottom:4px}.pdfb p{margin:0;font-size:16px;line-height:1.4}.pdfb .btn{grid-column:1/-1}
+@media(min-width:834px){.mapw{grid-template-columns:1fr 1fr;gap:26px;align-items:center}.seven{grid-template-columns:repeat(2,1fr);gap:12px}.seven a:last-child{grid-column:1/-1}.pdfb{grid-template-columns:110px minmax(0,1fr) auto;padding:26px;gap:26px}.pdfb .btn{grid-column:auto}.pdfb b{font-size:34px}}
+/* монитор */
+.mon{background:#10263F;border-radius:var(--R);padding:20px 16px;color:#fff;box-shadow:var(--sh2)}
+.mrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;align-items:center;height:44px;border-bottom:1px solid rgba(255,255,255,.12)}
+.mrow:last-child{border-bottom:0}.mrow span{font-weight:600;font-size:15px}
+.mrow svg{width:100%;height:36px;display:block}
+.mrow path{fill:none;stroke:#7E93AB;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.mrow.live path{stroke:#FF8A9E}.mon.ok .mrow path{stroke:#6FE0A8}
+.duo{display:grid;gap:24px}
+.duo .h2,.duo .lede{text-align:left;margin-left:0}.duo .lede{margin-bottom:0}
+@media(min-width:834px){.duo{grid-template-columns:1fr 1fr;gap:50px;align-items:center}}
+.softb{background:var(--soft)}
+.pain4 .chk{margin-bottom:10px;line-height:1.4}
+.diag .res{min-height:4.2em}
+.turn{text-align:center;padding:34px 20px;background:var(--peach-l);border-radius:var(--R);margin-top:30px}
+.turn b{display:block;font:300 clamp(32px,8vw,64px)/1.08 Oswald,sans-serif;color:var(--red-d)}
+.turn p{margin:12px auto 0;max-width:640px}
+.turn .r7{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 18px}.turn .r7 span{width:48px;height:48px;border-radius:50%;background:#fff;display:grid;place-items:center}.turn .r7 img{width:32px;height:32px}
+.turn .r7 span.q{border:3px dashed var(--red);background:transparent;color:var(--red-d);font:600 24px/1 Oswald}
+.rezept ul{grid-template-columns:1fr}@media(min-width:834px){.rezept ul{grid-template-columns:1fr 1fr}.rezept li:last-child{grid-column:1/-1}}
+.rezept li{align-items:center;line-height:1.4}.rezept .i3{background:var(--blue-l)}.rezept .rh b{font-size:28px}
+.week{display:block;width:100%;height:auto;border-radius:var(--R);box-shadow:var(--sh2)}
+.scr{display:grid;gap:20px;margin-top:26px}@media(min-width:834px){.scr{grid-template-columns:1.5fr 1fr;align-items:center}}
+.scr .bw video{aspect-ratio:738/392}
+.scr figure{margin:0}.scr figcaption{color:var(--ink2)}
+.phone::before{display:none}
+.phw figcaption{text-align:center;margin-top:12px}
+.dva{margin:24px 0 0}.dva img{width:100%;height:auto;border-radius:var(--R);display:block}.dva figcaption{margin-top:10px;color:var(--ink2);text-align:center}
+.revs{display:grid;gap:18px;margin-top:20px;align-items:start}.revs figure{margin:0;background:#fff;border-radius:20px;box-shadow:var(--sh);padding:10px;transition:translate .25s}.revs figure:hover{translate:0 -4px}.revs img{width:100%;height:auto;display:block;border-radius:12px}.revs figcaption{padding:10px 6px 4px;font-weight:600;line-height:1.35}
+@media(min-width:834px){.revs{grid-template-columns:repeat(3,1fr)}}
+.tcard .tt{font-size:28px}.tcard .btn{margin-top:auto}.tcard.hot .btn{background:var(--red);color:#fff}.tcard.hot .btn:hover{background:var(--red-d)}
+.tcard .once{font-size:15px;margin:0}.sums{display:flex;gap:12px;align-items:baseline;justify-content:center}.tl2 li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:center}.tl2 .ic{width:18px;height:18px}
+@media(min-width:834px){.tariffs{align-items:stretch}}
+.faq2{display:grid;gap:10px;margin:28px auto 0;max-width:860px}
+.faq2 details{background:#fff;border:1px solid #EDF0F5;border-radius:18px;box-shadow:var(--sh);transition:background .2s}.faq2 details:hover{background:var(--blue-l)}
+.faq2 summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;display:flex;gap:12px;justify-content:space-between;align-items:center;line-height:1.3}.faq2 summary::-webkit-details-marker{display:none}
+.faq2 .ic{width:20px;height:20px;color:var(--blue);transition:rotate .25s}.faq2 [open] .ic{rotate:90deg}.faq2 p{padding:0 18px 16px;margin:0;color:var(--ink2)}
+.fin .blue-panel{text-align:center;padding-bottom:0}.fin .h2{color:#fff}.fin .h2 b{color:var(--peach)}.fin .fb{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.fin .dcut{height:260px;overflow:hidden;margin-top:22px}.fin .dcut img{width:250px;height:auto}
+.foot{padding:26px 0 30px;color:var(--ink2);font-size:15px}.foot .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+section{padding:46px 0}@media(min-width:834px){section{padding:84px 0}}
+section[id]{scroll-margin-top:50px}
+@media(max-width:833px){.hero2{padding:16px 0 0}.photo-wrap{margin-top:-9%;width:290px}.lede{margin-bottom:22px}.rbadge{width:92px;height:92px}.rb1{left:0;top:150px}.rb2{right:0;top:210px}#karta{padding-top:40px}.scards{display:none}}
+@media(min-width:834px){.hbtns{position:absolute;right:0;top:480px;width:290px;margin:0}.hdoc{height:660px}.stage{min-height:800px}.lead-l{color:var(--ink)}}
+.h2 b,.h2 b .wd{font-weight:600;color:var(--blue)}.fin .h2 b,.fin .h2 b .wd{color:var(--peach)}
+.punch,.punch b,.phw figcaption,.dva figcaption,.turn p,.bw figcaption,.revs figcaption{hyphens:manual;-webkit-hyphens:manual}
+.pdfb b,.ts,.tl2,.rx p,.scards{hyphens:manual;-webkit-hyphens:manual}
+@media(min-width:834px) and (max-width:1099px){.stage{min-height:700px}.photo-wrap{width:310px}.hdoc{height:560px}.lead-l{width:205px;font-size:19px;top:420px}.hbtns{width:225px;top:420px}.hbtns .btn{padding:0 14px}.dbub{display:none}.rb1,.rb2{top:240px}}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol></svg>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Stellas</a>
+    <span class="sp"></span>
+    <details class="toc"><summary class="pill" aria-label="Разделы"><svg class="ic"><use href="#i-map"/></svg><span class="lbl">Разделы</span></summary><nav class="menu" id="tocMenu"></nav></details>
+    <i class="prog" id="prog"></i>
+  </div>
+</header>
+<main>
+<section class="hero2" id="start">
+  <i class="rings r1"></i><i class="rings r2"></i>
+  <div class="wrap">
+    <div class="stage">
+      <h1 class="giant" aria-label="7 сайтов, чтобы подтянуть немецкий"><span><b>7</b></span> <span>сайтов</span></h1>
+      <div class="rbadge rb1"><img src="media/e-head.webp" alt="" width="40" height="40"><b>7 навыков</b><small>на выбор</small></div>
+      <div class="rbadge rb2"><img src="media/e-gift.webp" alt="" width="40" height="40"><b>бесплатно</b><small>без оплаты</small></div>
+      <div class="photo-wrap">
+        <div class="hdoc"><img class="doc" src="media/doctor.webp" alt="Врач в белом халате" width="760" height="1422" fetchpriority="high"></div>
+        <div class="dbub"><span class="tx"><b lang="de">Wo tut es weh?</b><small>Где болит?</small></span><button class="say" type="button" data-say="Wo tut es weh?" aria-label="Озвучить"><svg class="ic"><use href="#i-volume-2"/></svg></button></div>
+      </div>
+      <p class="lead-l">Немецкий бесплатно: <b>один сайт на каждый навык.</b> Найди, что болит именно у тебя, и начни с этого.</p>
+      <div class="hbtns">
+        <a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a>
+        <a class="btn ghost" href="#karta">Где у меня болит?<svg class="ic"><use href="#i-arrow-down"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="karta" data-toc="Где болит">
+  <div class="wrap">
+    <h2 class="h2">Где <b>болит</b> твой немецкий?</h2>
+    <p class="lede">Нажми на точку. Получишь сайт и что на нем делать.</p>
+    <div class="mapw">
+      <div class="fig2 rv">
+        <svg viewBox="0 0 360 292" id="bodySvg" role="group" aria-label="Семь точек, семь навыков">
+          <g class="sil2"><path d="M40 292v-22c0-42 34-62 84-66 18-2 26-8 26-22v-14h60v14c0 14 8 20 26 22 50 4 84 24 84 66v22z"/><ellipse cx="180" cy="98" rx="78" ry="90"/><ellipse cx="102" cy="104" rx="13" ry="22"/><ellipse cx="258" cy="104" rx="13" ry="22"/></g>
+          <g id="hots"></g>
+        </svg>
+      </div>
+      <div class="rx" id="rx" aria-live="polite"></div>
+    </div>
+    <div class="seven stg"><a href="https://www.nachrichtenleicht.de/" target="_blank" rel="noopener"><img src="media/e-books.webp" alt="" width="36" height="36"><span><b>Чтение:</b> Nachrichtenleicht<small>новости простым языком</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://learngerman.dw.com/de/deutsch-lernen/s-9095" target="_blank" rel="noopener"><img src="media/e-ear.webp" alt="" width="36" height="36"><span><b>Слух:</b> Deutsche Welle<small>курсы и медленные новости</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.dwds.de/" target="_blank" rel="noopener"><img src="media/e-chat.webp" alt="" width="36" height="36"><span><b>Слова:</b> DWDS<small>словарь с примерами</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://grammis.ids-mannheim.de/fragen" target="_blank" rel="noopener"><img src="media/e-puzzle.webp" alt="" width="36" height="36"><span><b>Грамматика:</b> Grammis<small>справочник по правилам</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://forvo.com/languages/de/" target="_blank" rel="noopener"><img src="media/e-mic.webp" alt="" width="36" height="36"><span><b>Произношение:</b> Forvo<small>слова голосами носителей</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://languagetool.org/de" target="_blank" rel="noopener"><img src="media/e-memo.webp" alt="" width="36" height="36"><span><b>Письмо:</b> LanguageTool<small>проверка текста</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a><a href="https://www.goethe.de/de/spr/prf/ueb.html" target="_blank" rel="noopener"><img src="media/e-trophy.webp" alt="" width="36" height="36"><span><b>Экзамен:</b> Goethe-Institut<small>пробные варианты</small></span><svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+    <div class="pdfb rv"><img src="media/pdf.webp" alt="Обложка PDF “7 сайтов”" width="360" height="640" loading="lazy"><div><b>Рецепт на неделю лежит в PDF</b><p>К каждому сайту четыре шага, уровень и рабочая ссылка.</p></div><a class="btn" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a></div>
+  </div>
+</section>
+
+<section class="softb" id="platform" data-toc="Диагноз">
+  <div class="wrap">
+    <h2 class="h2">Лечишь то, <b>что не болит?</b></h2>
+    <p class="lede">Отметь, что из этого про тебя.</p>
+    <div class="anam">
+      <div class="pain4" id="pain4">
+        <button class="chk" type="button" aria-pressed="false"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Учу слова каждый вечер, а в магазине молчу.</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Читаю сносно, а на слух теряю половину.</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Делаю то, что уже получается. Так приятнее.</span></button>
+        <button class="chk" type="button" aria-pressed="false"><span class="bx"><svg class="ic"><use href="#i-check"/></svg></span><span>Сохранила десять сайтов и не прошла ни одного.</span></button>
+      </div>
+      <div class="diag" aria-live="polite"><span class="i3"><img src="media/e-clip.webp" alt="" width="64" height="64" loading="lazy"></span><p class="h3">Диагноз</p><div class="meter"><i id="anMeter"></i></div><p class="res" id="anRes">Отметь хотя бы один пункт.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="monitor" data-toc="Что будет дальше">
+  <div class="wrap duo">
+    <div>
+      <h2 class="h2">Один навык скачет. <b>Шесть лежат</b></h2>
+      <p class="lede">Представь кассу. Тебя о чем-то спросили, сзади очередь. Нужны сразу слух, слова, грамматика и произношение. А натренировано у тебя только чтение.</p>
+    </div>
+    <div class="mon rv" id="mon1"><div class="mrow live"><span>Чтение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0"/></svg></div><div class="mrow"><span>Слух</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Слова</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Грамматика</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Произношение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Письмо</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div><div class="mrow"><span>Экзамен</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18H294"/></svg></div></div>
+  </div>
+  <div class="wrap">
+    <div class="turn rv">
+      <div class="r7" id="r7"><span><img src="media/e-books.webp" alt="Чтение" width="32" height="32"></span><span><img src="media/e-ear.webp" alt="Слух" width="32" height="32"></span><span><img src="media/e-chat.webp" alt="Слова" width="32" height="32"></span><span><img src="media/e-puzzle.webp" alt="Грамматика" width="32" height="32"></span><span><img src="media/e-mic.webp" alt="Произношение" width="32" height="32"></span><span><img src="media/e-memo.webp" alt="Письмо" width="32" height="32"></span><span><img src="media/e-trophy.webp" alt="Экзамен" width="32" height="32"></span><span class="q">?</span></div>
+      <b>А кто с тобой поговорит?</b>
+      <p>Посчитай еще раз: в списке семь навыков, а разговора среди них нет. Сайты хорошие, я сама советую все семь. Но связать их в один план тебе придется самой, каждый вечер заново.</p>
+    </div>
+    <p class="punch">Ты не ленивая. Тебе дали семь лекарств и <b class="t-red">ни одного рецепта.</b></p>
+  </div>
+</section>
+
+<section class="softb" id="recept" data-toc="Рецепт: Stellas">
+  <div class="wrap">
+    <h2 class="h2">Рецепт: <b>все в одном месте</b></h2>
+    <p class="lede">Я собрала платформу Stellas так, чтобы навыки росли вместе.</p>
+    <div class="mon ok rv" id="mon2"><div class="mrow"><span>Чтение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0 l8 0 4-3 5 3 6 0 5-9 7 14 6-4 8 0"/></svg></div><div class="mrow"><span>Слух</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0 l8 0 4-4 5 4 6 0 5-12 7 18 6-6 8 0"/></svg></div><div class="mrow"><span>Слова</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0 l8 0 4-4 5 4 6 0 5-15 7 22 6-8 8 0"/></svg></div><div class="mrow"><span>Грамматика</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0 l8 0 4-3 5 3 6 0 5-11 7 16 6-6 8 0"/></svg></div><div class="mrow"><span>Произношение</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0 l8 0 4-4 5 4 6 0 5-14 7 21 6-7 8 0"/></svg></div><div class="mrow"><span>Письмо</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0 l8 0 4-3 5 3 6 0 5-10 7 15 6-5 8 0"/></svg></div><div class="mrow"><span>Экзамен</span><svg viewBox="0 0 294 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0 l8 0 4-4 5 4 6 0 5-13 7 20 6-6 8 0"/></svg></div></div>
+    <div class="rezept rv">
+      <div class="rh"><b>Назначение</b><span>принимать по одной теме в день</span></div>
+      <ul>
+        <li><span class="i3"><img src="media/e-books.webp" alt="" width="64" height="64" loading="lazy"></span><span><b>340+ гайдов A0–C1</b>объяснение, видео, упражнения и разбор ответов</span></li>
+        <li><span class="i3"><img src="media/e-ear.webp" alt="" width="64" height="64" loading="lazy"></span><span><b>7500+ слов</b>с озвучкой, транскрипцией и карточками</span></li>
+        <li><span class="i3"><img src="media/e-chat.webp" alt="" width="64" height="64" loading="lazy"></span><span><b>Разговор на B1–C1</b>диалоги и чат с ИИ-собеседником</span></li>
+        <li><span class="i3"><img src="media/e-trophy.webp" alt="" width="64" height="64" loading="lazy"></span><span><b>Экзамены</b>Goethe, telc, DTZ, ÖSD, TestDaF</span></li>
+        <li><span class="i3"><img src="media/e-cal.webp" alt="" width="64" height="64" loading="lazy"></span><span><b>Дорожная карта</b>от A0 до C1, видно, что учить сегодня</span></li>
+      </ul>
+    </div>
+    <p class="center mt"><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Получить доступ</a></p>
+  </div>
+</section>
+
+<section id="ekrany" data-toc="Как это выглядит">
+  <div class="wrap">
+    <h2 class="h2">Неделя, где <b>ничего не забыто</b></h2>
+    <p class="lede">Слова, тема, слух, в субботу практика вслух. Решать каждый вечер не надо.</p>
+    <picture><source media="(max-width:700px)" srcset="media/ritm.webp" width="800" height="1117"><img class="week" id="week" src="media/nedelya.webp" alt="Неделя ученика на дорожной карте Stellas" width="1400" height="1010" loading="lazy"></picture>
+    <figure class="dva" id="dva"><img src="media/mok-dva.webp" alt="Два телефона: раздел “Экзамен” и главная страница B1–C1" width="1300" height="975" loading="lazy"><figcaption>Раздел экзаменов и главная B1–C1. Открывается в Notion на телефоне, планшете и ноутбуке, в приложении даже без сети.</figcaption></figure>
+    <div class="scr">
+      <figure class="bw rv"><div class="bar3"><i></i><i></i><i></i></div><video class="vid" muted loop playsinline preload="none" data-poster="media/pv-lexika.jpg" width="738" height="392" aria-label="Запись экрана: лексика по ситуациям"><source src="media/pv-lexika.mp4" type="video/mp4"></video><figcaption>Слова по ситуациям: магазин, услуги, работа, документы.</figcaption></figure>
+      <figure class="phw rv"><div class="phone"><video class="vid" muted loop playsinline preload="none" data-poster="media/exam-modules.jpg" width="400" height="712" aria-label="Запись экрана: тренировка к экзамену"><source src="media/exam-modules.mp4" type="video/mp4"></video></div><figcaption>Тренировка к экзамену. Под каждым заданием объяснение.</figcaption></figure>
+    </div>
+    <div class="counters stg">
+      <div class="card"><span class="count" data-to="340" data-suf="+">340+</span><small>гайдов</small></div>
+      <div class="card"><span class="count" data-to="7500" data-suf="+">7500+</span><small>слов с озвучкой</small></div>
+      <div class="card"><span class="count" data-to="5">5</span><small>экзаменов</small></div>
+      <div class="card"><span class="count" data-to="100" data-suf="+">100+</span><small>студентов в наших разговорных клубах</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="softb" id="otzyvy" data-toc="Отзывы">
+  <div class="wrap">
+    <h2 class="h2">Кто уже <b>на поправке</b></h2>
+    <div class="revs" id="revs">
+      <figure><img src="media/rv-dtz-b1-sertifikat.webp" alt="Отзыв с сертификатом DTZ B1, личные данные закрыты" width="900" height="1065" loading="lazy"><figcaption>“получилось сдать этот тест”</figcaption></figure>
+      <figure><img src="media/lassen-rev2.jpg" alt="Отзыв: отличная платформа для самостоятельного изучения" width="680" height="436" loading="lazy"><figcaption>“Отличная платформа для самостоятельного изучения немецкого языка!”</figcaption></figure>
+      <figure><img src="media/rev-clear.webp" alt="Отзыв: удобно и понятно, материал подается последовательно" width="720" height="220" loading="lazy"><figcaption>“легко учиться и не теряться”</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="prices" data-toc="Тарифы и вопросы">
+  <div class="wrap">
+    <h2 class="h2">Выбери <b>свою дозу</b></h2>
+    <p class="lede">По отдельности две части стоят 40 €. Вместе 30 €.</p>
+    <div class="tariffs">
+      <div class="tcard hot"><div class="pbox w"><i class="tp"></i><i class="sd"></i><div class="fr"><b>A0–C1</b><small>Stellas</small></div></div><p class="tt">Все уровни</p><p class="ts">весь путь и экзамены</p>
+        <ul class="tl2"><li><svg class="ic"><use href="#i-check"/></svg>340+ гайдов и обе дорожные карты</li><li><svg class="ic"><use href="#i-check"/></svg>Экзамены и ИИ-собеседник</li><li><svg class="ic"><use href="#i-gift"/></svg>A0–A2 на украинском в подарок</li></ul>
+        <div class="sums"><span class="told">40 €</span><span class="tsum">30 €</span></div><p class="once">один платеж, доступ навсегда</p><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Забрать все уровни</a></div>
+      <div class="tcard"><div class="pbox"><i class="tp"></i><i class="sd"></i><div class="fr"><b>A0–A2</b><small>Stellas</small></div></div><p class="tt">С нуля</p><p class="ts">до бытового разговора</p>
+        <ul class="tl2"><li><svg class="ic"><use href="#i-check"/></svg>Гайды и карта A0–A2</li><li><svg class="ic"><use href="#i-check"/></svg>Слова с озвучкой и карточки</li></ul>
+        <div class="sums"><span class="tsum">20 €</span></div><p class="once">один платеж, доступ навсегда</p><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять A0–A2</a></div>
+      <div class="tcard"><div class="pbox"><i class="tp"></i><i class="sd"></i><div class="fr"><b>B1–C1</b><small>Stellas</small></div></div><p class="tt">Дальше</p><p class="ts">работа, экзамен, свободная речь</p>
+        <ul class="tl2"><li><svg class="ic"><use href="#i-check"/></svg>Гайды и карта B1–C1</li><li><svg class="ic"><use href="#i-check"/></svg>Интерактивные гайды и чат с ИИ</li></ul>
+        <div class="sums"><span class="tsum">20 €</span></div><p class="once">один платеж, доступ навсегда</p><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Взять B1–C1</a></div>
+    </div>
+    <div class="faq2">
+      <details open><summary>Зачем платить, если есть семь бесплатных сайтов?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Если план ты держишь сама, хватит и их. Платформа нужна, когда хочется открыть одну страницу и сразу видеть тему, слова к ней, упражнения и ответы.</p></details>
+      <details><summary>У меня болит только один навык. Подойдет?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Да. Гайды открыты все сразу, начинай с нужного раздела.</p></details>
+      <details><summary>Это подписка?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>Нет. Один платеж, доступ навсегда, обновления бесплатные.</p></details>
+      <details><summary>Говорить тоже научусь?<svg class="ic"><use href="#i-arrow-right"/></svg></summary><p>На B1–C1 есть диалоги и чат с ИИ-собеседником. На A0–A2 слова и фразы можно слушать и повторять вслух.</p></details>
+    </div>
+    <p class="center mt"><a class="btn ghost" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><svg class="ic"><use href="#i-send"/></svg>Спросить в Telegram</a></p>
+  </div>
+</section>
+
+<section class="fin" id="final">
+  <div class="wrap"><div class="blue-panel">
+    <h2 class="h2">Рецепт выписан. <b>Начни сегодня</b></h2>
+    <p>Первая тема уже ждет на карте. Если пока рано, забери PDF с семью сайтами.</p>
+    <div class="fb"><a class="btn" href="https://app.lava.top/801303618?tabId=products&amp;sort=published" target="_blank" rel="noopener">Получить доступ</a><a class="btn white" href="Stellas_navyki.pdf" download><svg class="ic"><use href="#i-file-text"/></svg>Скачать PDF <small>1,5 МБ</small></a></div>
+    <div class="dcut"><img src="media/doctor.webp" alt="" width="760" height="1422" loading="lazy"></div>
+  </div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><a class="logo" href="#start"><img src="media/logo.webp" alt="" width="30" height="30">Stellas</a><a href="#karta">7 сайтов</a><a href="#recept">Платформа</a><a href="#prices">Тарифы</a><span>2026</span></div></footer>
+
+<script>
+function xInit(){
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var G=(window.gsap&&window.ScrollTrigger&&!RM)?gsap:null;
+if(G){gsap.registerPlugin(ScrollTrigger);if(window.SplitText)gsap.registerPlugin(SplitText);ScrollTrigger.config({ignoreMobileResize:true});}
+/* озвучка: только по нажатию */
+var deVoice=null,hasTTS='speechSynthesis' in window;
+function pickVoice(){try{var v=speechSynthesis.getVoices();deVoice=v.find(function(x){return /^de(-|_)DE/i.test(x.lang)})||v.find(function(x){return /^de/i.test(x.lang)})||null}catch(e){}}
+if(hasTTS){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}else document.documentElement.classList.add('nosay');
+document.addEventListener('click',function(e){var b=e.target.closest('[data-say]');if(!b||!hasTTS)return;try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(b.getAttribute('data-say'));u.lang='de-DE';if(deVoice)u.voice=deVoice;u.rate=.9;b.classList.add('talk');u.onend=u.onerror=function(){b.classList.remove('talk')};speechSynthesis.speak(u)}catch(x){}});
+/* разделы */
+var secs=$$('section[data-toc]');
+$('#tocMenu').innerHTML=secs.map(function(s,i){return '<a href="#'+s.id+'"><span class="num">'+(i+1)+'</span>'+s.getAttribute('data-toc')+'</a>'}).join('');
+document.addEventListener('click',function(e){var d=$('.toc');if(d.open&&(!d.contains(e.target)||e.target.closest('#tocMenu a')))d.removeAttribute('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')$('.toc').removeAttribute('open')});
+function onScroll(){var h=document.documentElement,m=h.scrollHeight-innerHeight;$('#prog').style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';var c=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.4)c=s.id});$$('#tocMenu a').forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+c)})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* карта: точка -> рецепт */
+var SK=[["Чтение", "Nachrichtenleicht", "https://www.nachrichtenleicht.de/", "e-books", "Открываю статью и тону в первом абзаце", "Новости простым немецким. Прочитай одну, потом нажми Hören и послушай ее же.", "С A2"], ["Слух", "Deutsche Welle", "https://learngerman.dw.com/de/deutsch-lernen/s-9095", "e-ear", "Читаю нормально, а в разговоре не успеваю", "Бесплатные курсы по уровням и медленные новости с текстом. Слушай сначала без текста, потом с ним.", "Курсы с A1, новости с B2"], ["Слова", "DWDS", "https://www.dwds.de/", "e-chat", "Слово знаю, а куда его вставить, нет", "Немецкий словарь с примерами. Найди, с какими словами твое слово дружит, и составь фразу.", "С B1"], ["Грамматика", "Grammis", "https://grammis.ids-mannheim.de/fragen", "e-puzzle", "Правило выучила, а вопросы остались", "Справочник института немецкого языка. Открой раздел с вопросами и найди свой спорный случай.", "С уверенного B1"], ["Произношение", "Forvo", "https://forvo.com/languages/de/", "e-mic", "Говорю слово, а меня переспрашивают", "Слова голосами носителей. Послушай два голоса, повтори и запиши себя.", "С первого дня"], ["Письмо", "LanguageTool", "https://languagetool.org/de", "e-memo", "Отправляю письмо и надеюсь, что там все верно", "Проверяет текст и объясняет ошибки. Сначала напиши сама, потом вставляй. Есть и платная версия.", "Ловит не все ошибки"], ["Экзамен", "Goethe-Institut", "https://www.goethe.de/de/spr/prf/ueb.html", "e-trophy", "Не знаю, готова ли я к экзамену", "Пробные варианты с ответами. Реши одну часть по таймеру и посмотри, где ошибок больше.", "A1–C2"]], XY=[[213,84],[260,108],[180,32],[118,58],[180,140],[74,246],[222,246]];
+$('#hots').innerHTML=SK.map(function(s,i){return '<g class="hot2" tabindex="0" role="button" aria-label="'+s[0]+'" data-i="'+i+'" transform="translate('+XY[i]+')"><circle class="p" r="17"/><circle class="hit" r="27"/><circle class="k" r="17"/><text y="6">'+(i+1)+'</text></g>'}).join('');
+var rx=$('#rx'),touched=false;
+function show(i,user){
+  var s=SK[i];$$('.hot2').forEach(function(h,k){h.classList.toggle('on',k===i)});
+  rx.innerHTML='<div class="rq">“'+s[4]+'”</div><div class="rm"><img src="media/'+s[3]+'.webp" alt="" width="60" height="60"><div><b>'+s[1]+'</b><em>'+s[0]+'. '+s[6]+'</em></div><p>'+s[5]+'</p><a class="btn" href="'+s[2]+'" target="_blank" rel="noopener">Открыть '+s[1]+'<svg class="ic"><use href="#i-arrow-right"/></svg></a></div>';
+  if(G){gsap.fromTo(rx,{rotation:user?-1.500:0,y:14},{rotation:0,y:0,duration:.5,ease:'back.out(2)'});gsap.fromTo($('img',rx),{scale:.4,rotation:-25},{scale:1,rotation:0,duration:.6,ease:'back.out(2.500)'})}
+}
+show(0);
+$$('.hot2').forEach(function(h,i){h.addEventListener('click',function(){show(i,1)});h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i,1)}})});
+/* диагноз */
+var RES=['Отметь хотя бы один пункт.','Легкая форма. Ты точно знаешь, где болит, осталось начать с этого места.','Обычная история: сильное тренируешь, слабое откладываешь.','Навыки разбежались. Еще одно приложение тут не поможет, нужен порядок.','Полный набор. Сил уходит много, а вложены они в то, что и так работает.'];
+$('#pain4').addEventListener('click',function(e){var b=e.target.closest('.chk');if(!b)return;var on=b.classList.toggle('on');b.setAttribute('aria-pressed',on);var n=$$('.chk.on',this).length;$('#anMeter').style.width=n*25+'%';$('#anRes').textContent=RES[n];if(G)gsap.fromTo('#anRes',{y:12},{y:0,duration:.4,ease:'back.out(2)'})});
+/* видео */
+$$('video.vid').forEach(function(v){v.muted=true;if(RM){v.poster=v.getAttribute('data-poster');return}
+  new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){v.poster=v.getAttribute('data-poster');o.disconnect()}})},{rootMargin:'900px 0px'}).observe(v);
+  new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.2}).observe(v)});
+if(!G)return;
+$$('.count').forEach(function(c){var to=+c.getAttribute('data-to'),suf=c.getAttribute('data-suf')||'',o={v:0};ScrollTrigger.create({trigger:c,start:'top 94%',once:true,onEnter:function(){gsap.to(o,{v:to,duration:1.300,ease:'power2.out',onUpdate:function(){c.textContent=Math.round(o.v)+suf}})}})});
+if(window.SplitText){var spl=function(){$$('.h2').forEach(function(h){var st=new SplitText(h,{type:'words',wordsClass:'wd'});gsap.from(st.words,{yPercent:55,rotation:5,duration:.7,stagger:.06,ease:'back.out(2)',scrollTrigger:{trigger:h,start:'top 90%'}})});ScrollTrigger.refresh()};(document.fonts&&document.fonts.ready)?document.fonts.ready.then(spl):spl()}
+gsap.from('.giant span',{yPercent:40,rotation:-4,duration:.9,stagger:.12,ease:'back.out(1.800)'});
+gsap.from('.hdoc .doc',{yPercent:12,duration:1.100,ease:'power3.out'});
+gsap.from('.rbadge',{scale:.3,duration:.8,stagger:.15,delay:.4,ease:'back.out(3)'});
+gsap.to('.rb1',{y:-9,duration:2.400,repeat:-1,yoyo:true,ease:'sine.inOut',delay:1.300});gsap.to('.rb2',{y:10,duration:2.800,repeat:-1,yoyo:true,ease:'sine.inOut',delay:1.300});
+gsap.to('.hdoc .doc',{y:36,ease:'none',scrollTrigger:{trigger:'#start',start:'top top',end:'bottom top',scrub:.6}});
+ScrollTrigger.batch('.rv',{start:'top 92%',once:true,onEnter:function(b){gsap.from(b,{y:46,rotation:1.200,duration:.8,stagger:.1,ease:'back.out(1.600)'})}});
+ScrollTrigger.batch('.stg > *',{start:'top 95%',once:true,onEnter:function(b){gsap.from(b,{y:34,scale:.95,duration:.6,stagger:.06,ease:'back.out(1.800)'})}});
+gsap.from('.hot2 .k',{scale:0,transformOrigin:'50% 50%',duration:.6,stagger:.08,ease:'back.out(3)',scrollTrigger:{trigger:'#bodySvg',start:'top 80%'}});
+gsap.from('#pain4 .chk',{x:-50,duration:.6,stagger:.1,ease:'back.out(1.600)',scrollTrigger:{trigger:'#pain4',start:'top 85%'}});
+/* кардиограммы рисуются за прокруткой */
+function draw(id,st,en){gsap.fromTo($$(id+' svg'),{clipPath:'inset(0% 100% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',stagger:.12,scrollTrigger:{trigger:id,start:st,end:en,scrub:.6}})}
+draw('#mon1','top 85%','bottom 60%');draw('#mon2','top 85%','bottom 60%');
+gsap.from('#r7 span',{scale:0,duration:.5,stagger:.12,ease:'back.out(2.500)',scrollTrigger:{trigger:'#r7',start:'top 82%'}});
+gsap.to('#r7 .q',{rotation:12,duration:.5,repeat:-1,yoyo:true,ease:'sine.inOut',delay:2});
+gsap.from('.rezept li',{x:function(i){return i%2?50:-50},duration:.6,stagger:.1,ease:'back.out(1.600)',scrollTrigger:{trigger:'.rezept ul',start:'top 82%'}});
+gsap.fromTo('#week',{scale:.88,y:40},{scale:1,y:0,ease:'none',scrollTrigger:{trigger:'#week',start:'top bottom',end:'center 55%',scrub:.6}});
+gsap.fromTo('#dva img',{scale:.9,rotation:-3},{scale:1,rotation:0,ease:'none',scrollTrigger:{trigger:'#dva',start:'top bottom',end:'center 55%',scrub:.6}});
+gsap.from('#revs figure',{y:70,rotation:function(i){return [-4,3,-3][i]},duration:.8,stagger:.14,ease:'back.out(1.600)',scrollTrigger:{trigger:'#revs',start:'top 85%'}});
+gsap.from('.pbox',{y:-50,rotation:-10,duration:.8,stagger:.15,ease:'bounce.out',scrollTrigger:{trigger:'.tariffs',start:'top 80%'}});
+gsap.from('.dcut img',{yPercent:30,ease:'none',scrollTrigger:{trigger:'.dcut',start:'top bottom',end:'bottom bottom',scrub:.6}});
+addEventListener('load',function(){ScrollTrigger.refresh()});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',xInit);else xInit();
+</script>
+</body>
+</html>
